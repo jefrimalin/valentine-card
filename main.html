@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Small Multiple Balloons</title>
+
+<style>
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #f3b0b0;
+    font-family: Arial, sans-serif;
+}
+
+/* Center Text */
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+/* Medium Window Box */
+.wish-box {
+    width: 400px;              /* medium size */
+    padding: 30px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.wish-box h1 {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.wish-box p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Button Style */
+.wish-box button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #ffffff;
+    color: #e74c3c;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.wish-box button:hover {
+    background: #f4c542;
+    color: black;
+}
+
+
+/* Balloon Base (SMALL SIZE) */
+.balloon {
+    position: absolute;
+    bottom: -100px;
+    width: 40px;     /* smaller */
+    height: 40px;    /* smaller */
+    border-radius: 50%;
+    animation: floatUp linear infinite;
+}
+
+/* Shine */
+.balloon::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 20px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    top: 8px;
+    left: 8px;
+}
+
+/* Knot */
+.balloon::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 8px;
+    height: 6px;
+    background: inherit;
+    clip-path: polygon(50% 100%, 0 0, 100% 0);
+}
+
+
+#yesBtn {
+    background: #ff4d6d;
+    color: white;
+}
+
+#yesBtn:hover {
+    transform: scale(1.05);
+    background: #ff2a55;
+}
+
+#noBtn {
+    background: #ffffff;
+    color: #ff4d6d;
+}
+
+#noBtn:hover {
+    background: #ff4d6d;
+    color: white;
+}
+
+/* S-Shape String */
+.string {
+    position: absolute;
+    width: 30px;
+    height: 80px;
+    bottom: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Different Positions & Colors */
+.b1 { left: 10%; background: #e74c3c; animation-duration: 9s; }
+.b2 { left: 25%; background: #f4c542; animation-duration: 11s; }
+.b3 { left: 40%; background: #3498db; animation-duration: 8s; }
+.b4 { left: 55%; background: #2ecc71; animation-duration: 10s; }
+.b5 { left: 70%; background: #9b59b6; animation-duration: 12s; }
+.b6 { left: 85%; background: #ff7f50; animation-duration: 9s; }
+
+/* Floating Animation */
+@keyframes floatUp {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-120vh); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="content">
+    <div class="wish-box">
+        <h1>💖 Will You Be My Valentine? 💖</h1>
+        <p>
+            Every moment with you is special.<br>
+            You fill my heart with love and happiness.<br><br>
+            Say yes and make my day magical! ✨
+        </p>
+        <div class="buttons">
+            <button id="yesBtn">Yes 💘</button>
+            <button id="noBtn">No 😢</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- Multiple Small Balloons -->
+
+<div class="balloon b1">
+    <svg class="string" viewBox="0 0 30 100">
+        <path d="M15 0 C 0 20, 30 40, 15 60 S 0 80, 15 100"
+              stroke="#2c3e50"
+              stroke-width="2"
+              fill="transparent"/>
+    </svg>
+</div>
+
+<div class="balloon b2">
+    <svg class="string" viewBox="0 0 30 100">
+        <path d="M15 0 C 0 20, 30 40, 15 60 S 0 80, 15 100"
+              stroke="#2c3e50"
+              stroke-width="2"
+              fill="transparent"/>
+    </svg>
+</div>
+
+<div class="balloon b3">
+    <svg class="string" viewBox="0 0 30 100">
+        <path d="M15 0 C 0 20, 30 40, 15 60 S 0 80, 15 100"
+              stroke="#2c3e50"
+              stroke-width="2"
+              fill="transparent"/>
+    </svg>
+</div>
+
+<div class="balloon b4">
+    <svg class="string" viewBox="0 0 30 100">
+        <path d="M15 0 C 0 20, 30 40, 15 60 S 0 80, 15 100"
+              stroke="#2c3e50"
+              stroke-width="2"
+              fill="transparent"/>
+    </svg>
+</div>
+
+<div class="balloon b5">
+    <svg class="string" viewBox="0 0 30 100">
+        <path d="M15 0 C 0 20, 30 40, 15 60 S 0 80, 15 100"
+              stroke="#2c3e50"
+              stroke-width="2"
+              fill="transparent"/>
+    </svg>
+</div>
+
+<div class="balloon b6">
+    <svg class="string" viewBox="0 0 30 100">
+        <path d="M15 0 C 0 20, 30 40, 15 60 S 0 80, 15 100"
+              stroke="#2c3e50"
+              stroke-width="2"
+              fill="transparent"/>
+    </svg>
+</div>
+
+<script>
+// Yes Button
+document.getElementById("yesBtn").addEventListener("click", function() {
+    alert("💖 Yay! You said Yes! Happy Valentine’s Day! 💖");
+});
+
+// No Button Runs Away
+const noBtn = document.getElementById("noBtn");
+noBtn.addEventListener("mouseenter", function() {
+    // Random position within card
+    const card = document.querySelector(".wish-box");
+    const cardRect = card.getBoundingClientRect();
+    const x = Math.random() * (cardRect.width - noBtn.offsetWidth);
+    const y = Math.random() * (cardRect.height - noBtn.offsetHeight);
+    noBtn.style.position = "absolute";
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
